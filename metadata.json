@@ -1,0 +1,7 @@
+{
+  "name": "Smart Booking Voice Assistant",
+  "description": "A voice-powered assistant that lets travellers check schedules, book flights, and get ticketing help, simulating a WhatsApp experience using the Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
